@@ -19,3 +19,16 @@ print("Out of loop from break")
 # dictionary is Write in "{}"
 # dictionary is Write in "{key : value}"
 # dictionary can be number, string, tuple, set,
+a1 = input("Enter First Number: ")
+b1 = "devendra"
+
+if a1 == b1:
+    print("Name is correct")
+else:
+    print("Fill Again")
+
+p1 = input("Enter Password: ")
+if p1 == "1234":    
+    print("Password is correct")
+else:
+    print("Password is incorrect")
