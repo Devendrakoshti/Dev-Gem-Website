@@ -1,0 +1,17 @@
+{
+  "name": "teska-uk-website",
+  "private": true,
+  "scripts": {
+    "build": "npm run css:build && npm run js:build",
+    "css:build": "tailwindcss -i ./css/input.css -o ./css/output.css --minify",
+    "css:watch": "tailwindcss -i ./css/input.css -o ./css/output.css --watch",
+    "js:build": "terser ./js/app.js --compress --mangle --comments /^!/ -o ./js/app.min.js"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "terser": "^5.51.4"
+  }
+}
