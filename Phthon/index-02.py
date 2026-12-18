@@ -32,3 +32,23 @@ if p1 == "1234":
     print("Password is correct")
 else:
     print("Password is incorrect")
+
+username=input("Enter The user Name:")
+if username=="admin":
+    i=4
+    while true:
+        password=input("Enter You Password")
+        if password=="admin":
+            print("Login Succesfull")
+            break
+        else:
+            i-=1
+            if i>0
+               if i==1:
+                 print("Login After 24 hours")
+                break
+                else:
+                    print(f"Password is wrong {i-1}")
+                    continew
+            else:
+                break
