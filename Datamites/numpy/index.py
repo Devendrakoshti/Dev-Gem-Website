@@ -81,4 +81,3 @@ arr_4d.astype("int")
 # Transpose of an array
 # Row covrersion to column and column conversion to row
 transpose=arr_2d.T # Transpose of 2D array
-
